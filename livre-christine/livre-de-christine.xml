@@ -1,0 +1,717 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-model href="http://www.tei-c.org/release/xml/tei/custom/schema/relaxng/tei_all.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?>
+<?xml-model href="http://www.tei-c.org/release/xml/tei/custom/schema/relaxng/tei_all.rng" type="application/xml"
+	schematypens="http://purl.oclc.org/dsdl/schematron"?>
+
+<!DOCTYPE TEI[
+   <!ENTITY sl "&#383;">
+   <!ENTITY Christ "&#935;&#961;">
+   <!ENTITY et-tironien "&#8266;">
+]>
+
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+   <teiHeader>
+      <fileDesc>
+         <titleStmt>
+            <title>Balisage de deux folios de l'“Oraison Notre Dame” de Christine de Pizan (BnF fr.
+               12779)</title>
+         </titleStmt>
+         <publicationStmt>
+            <p>Édition réalisée par Adrien Savard-Arseneault dans le cadre de l'atelier HNU6052 et
+               présentée à Clara Grometto</p>
+         </publicationStmt>
+         <sourceDesc>
+            <msDesc xml:id="A">
+               <!-- identifier le manuscrit -->
+               <msIdentifier>
+                  <country>France</country>
+                  <settlement>Paris</settlement>
+                  <institution>Bibliothèque nationale de France</institution>
+                  <repository>Instance de conservation</repository>
+                  <collection>Département des manuscrits</collection>
+                  <idno>Français 12279</idno>
+                  <msName>Christine de Pizan, Le Livre de Christine (recueil)</msName>
+                  <altIdentifier>
+                     <idno>Supplément français 6259</idno>
+                     <note>Ancienne cote</note>
+                  </altIdentifier>
+                  <altIdentifier>
+                     <idno>Mouchet 6</idno>
+                     <note>Ancienne cote</note>
+                  </altIdentifier>
+                  <altIdentifier>
+                     <idno type="ark">12148/btv1b60001038</idno>
+                  </altIdentifier>
+               </msIdentifier>
+               <!--Fiche du manuscrit-->
+               <head>
+                  <title>Le Livre de Christine</title>
+                  <origDate>1402-1405</origDate>
+               </head>
+               <!-- Structure du manuscrit -->
+               <msContents>
+                  <summary>Recueil de textes de dix-neuf textes attribués à Christine de
+                     Pizan.</summary>
+                  <textLang mainLang="frm" otherLangs="lat"> Manuscrit en moyen français. Contient
+                     également quelques phrases et citations en latin. </textLang>
+                  <msItemStruct>
+                     <locus from="f1r" to="f21v"> Folio 1 recto (1ere colonne) au folio 21 verso (2e
+                        colonne) </locus>
+                     <author>
+                        <forename>Christine</forename>
+                        <surname>de Pizan</surname>
+                     </author>
+                     <title>Cent balades</title>
+                     <incipit>Aucunes gens me prient que je face</incipit>
+                     <explicit>En escrit y ay mis mon nom. Explicit C balades</explicit>
+                  </msItemStruct>
+                  <msItemStruct>
+                     <locus from="f21br" to="f24v"> Folio 21 bis recto (1ere colonne) au folio 24
+                        verso (1ere colonne) </locus>
+                     <author>
+                        <forename>Christine</forename>
+                        <surname>de Pizan</surname>
+                     </author>
+                     <title>Virelays</title>
+                     <incipit>Virelays. I. Je chante par couverture</incipit>
+                     <explicit>mais a quoy que l'en tende / On doit cr[oire ce que la loy
+                        commande]</explicit>
+                  </msItemStruct>
+                  <msItemStruct>
+                     <locus from="f24v" to="f25r"> Folio 24 verso (1ere colonne) au folio 25 recto
+                        (1ere colonne) </locus>
+                     <author>
+                        <forename>Christine</forename>
+                        <surname>de Pizan</surname>
+                     </author>
+                     <title>Les balades d'estrange façon</title>
+                     <incipit>Doulçour, bonté, gentillesce / Noblesce, beauté, grant
+                        honnour</incipit>
+                     <explicit>Paine y mettray, c'est le devoir / Voué aux loyaux. Tu as dit
+                        voir</explicit>
+                  </msItemStruct>
+                  <msItemStruct>
+                     <locus from="f25r" to="f32v"> Folio 25 recto (2e colonne) au folio 32 verso (2e
+                        colonne) </locus>
+                     <author>
+                        <forename>Christine</forename>
+                        <surname>de Pizan</surname>
+                     </author>
+                     <title>Ballades de divers propos</title>
+                     <incipit>Assez acquiert tresor &amp; sengourie</incipit>
+                     <explicit>D'entreprendre armes et paine</explicit>
+                  </msItemStruct>
+                  <msItemStruct>
+                     <locus from="f33r" to="f34v"> Folio 33 recto (1ere colonne) au folio 34 recto
+                        (2e colonne) </locus>
+                     <author>
+                        <forename>Christine</forename>
+                        <surname>de Pizan</surname>
+                     </author>
+                     <title>Complainte amoureuse</title>
+                     <incipit>Doulce dame, veulliez oïr la plainte</incipit>
+                     <explicit>Et puis a l'ame appreste / Legiere amende. Explicit etc.</explicit>
+                  </msItemStruct>
+                  <msItemStruct>
+                     <locus from="f37r" to="f39r"> Folio 37 recto (1ere colonne) au folio 39 recto
+                        (1ere colonne) </locus>
+                     <author>
+                        <forename>Christine</forename>
+                        <surname>de Pizan</surname>
+                     </author>
+                     <title>Lays</title>
+                     <incipit>... y a qui charge / d'avoir fausse et fainte cointise ...</incipit>
+                     <explicit>Sur tous bons sans contredire. Explicit</explicit>
+                     <note>Incomplet, folios 35 et 36 manquants.</note>
+                  </msItemStruct>
+                  <msItemStruct>
+                     <locus from="f39r" to="f45r"> Folio 39 recto (2e colonne) au folio 45 recto (2e
+                        colonne) </locus>
+                     <author>
+                        <forename>Christine</forename>
+                        <surname>de Pizan</surname>
+                     </author>
+                     <title>Rondeaux</title>
+                     <incipit>Com turtre suis sans per toute seulete</incipit>
+                     <explicit>Plaist / Dieux. Explicit etc.</explicit>
+                  </msItemStruct>
+                  <msItemStruct>
+                     <locus from="f45v" to="48v"> Folio 45 verso (1ere colonne) au folio 48 verso
+                        (2e colonne) </locus>
+                     <author>
+                        <forename>Christine</forename>
+                        <surname>de Pizan</surname>
+                     </author>
+                     <title>Jeux a vendre</title>
+                     <incipit>Je vous vens la passe Rose</incipit>
+                     <explicit>Ma gracieuse dame chiere</explicit>
+                     <note>Incomplet. Folio 49 manquant.</note>
+                  </msItemStruct>
+                  <msItemStruct>
+                     <locus from="f50r" to="f65r"> Folio 50 recto (1ere colonne) au folio 65 recto
+                        (2e colonne) </locus>
+                     <author>
+                        <forename>Christine</forename>
+                        <surname>de Pizan</surname>
+                     </author>
+                     <title>Débat de deux amants</title>
+                     <incipit>Un grant debat dont J'oÿ fort tencier</incipit>
+                     <explicit>En tous les lieux ou es crestienté. Explicit le debat des deux
+                        amants</explicit>
+                  </msItemStruct>
+                  <msItemStruct>
+                     <locus from="f65v" to="f71v"> Folio 65 verso (1ere colonne) au folio 71 verso
+                        (2e colonne) </locus>
+                     <author>
+                        <forename>Christine</forename>
+                        <surname>de Pizan</surname>
+                     </author>
+                     <title>Epistre au dieu d'Amours</title>
+                     <incipit>Cupido par la grace de lui</incipit>
+                     <explicit>cui amans font leurs clamours. Explicit</explicit>
+                  </msItemStruct>
+                  <msItemStruct>
+                     <locus from="f72r" to="f77r"> Folio 72 recto (1ere colonne) au folio 77 recto
+                        (1ere colonne) </locus>
+                     <author>
+                        <forename>Christine</forename>
+                        <surname>de Pizan</surname>
+                     </author>
+                     <title>Dit de la Rose</title>
+                     <incipit>A Tous les princes amoureux</incipit>
+                     <explicit>Il sauroit le nom bel et digne. Explicit le dit de la rose</explicit>
+                  </msItemStruct>
+                  <msItemStruct>
+                     <locus from="f77v" to="f89v"> Folio 77 verso (1ere colonne) au folio 89 verso
+                        (1ere colonne) </locus>
+                     <author>
+                        <forename>Christine</forename>
+                        <surname>de Pizan</surname>
+                     </author>
+                     <title>Livre des trois jugements</title>
+                     <incipit>Bon seneschal de hainaut preux et sage</incipit>
+                     <explicit>Pry Jhesucrist qui ne fault ne ne fine. Explicit le dit des .iii.
+                        jugemens</explicit>
+                  </msItemStruct>
+                  <msItemStruct>
+                     <locus from="f90r" to="f106r"> Folio 90 recto (1ere colonne) au folio 106 recto
+                        (2e colonne) </locus>
+                     <author>
+                        <forename>Christine</forename>
+                        <surname>de Pizan</surname>
+                     </author>
+                     <title>Dit de Poissy</title>
+                     <incipit>Bon chevalier vaillant plain de savoir</incipit>
+                     <explicit>Que vraye amour tient subgiez et creintis. Explicit le Dit de
+                        Poyssy</explicit>
+                  </msItemStruct>
+                  <msItemStruct>
+                     <locus from="f106v" to="f141r"> Folio 106 verso (1ere colonne) au folio 141
+                        recto (2e colonne) </locus>
+                     <author>
+                        <forename>Christine</forename>
+                        <surname>de Pizan</surname>
+                     </author>
+                     <title>Epître Othéa</title>
+                     <incipit>Treshaulte flour par le monde louee</incipit>
+                     <explicit>Ad ce propos dit le saige. Auris bona audiet cum omni concupiscencia
+                        sapienciam. Ecclesiastici. iii. Capitulo. Explicit l'Epistre
+                        Othea</explicit>
+                  </msItemStruct>
+                  <msItemStruct>
+                     <locus from="f141v" to="f149r"> Folio 141 verso (1ere colonne) au folio 149
+                        recto (1ere colonne) </locus>
+                     <author>
+                        <forename>Christine</forename>
+                        <surname>de Pizan</surname>
+                     </author>
+                     <title>Epîtres sur le Roman de la Rose</title>
+                     <incipit>A tresexcellent / treshaulte et tres redoubtee princesse</incipit>
+                     <explicit>La tienne cristine de pizan. Explicit les epistres sus le Rommant de
+                        la Rose</explicit>
+                  </msItemStruct>
+                  <msItemStruct>
+                     <locus from="f149v" to="f153v"> Folio 149 verso (1ere colonne) au folio 153
+                        verso (2e colonne) </locus>
+                     <author>
+                        <forename>Christine</forename>
+                        <surname>de Pizan</surname>
+                     </author>
+                     <title>Enseignement à son fils</title>
+                     <incipit>Filz je n'ai mie grant tresor</incipit>
+                     <explicit>Et l'ame durera sans fin. Explicit les diz moraux</explicit>
+                  </msItemStruct>
+                  <msItemStruct>
+                     <locus from="f154r" to="f155v"> Folio 154 recto (1ere colonne) au folio 155
+                        verso (2e colonne) </locus>
+                     <author>
+                        <forename>Christine</forename>
+                        <surname>de Pizan</surname>
+                     </author>
+                     <title>Oraison Notre Dame</title>
+                     <incipit>O vierge pure Incomparable</incipit>
+                     <explicit>A ceulx qui ont pechié remis / Nous ottroit et grace pleniere.
+                        Amen</explicit>
+                  </msItemStruct>
+                  <msItemStruct>
+                     <locus from="f156r" to="f156v"> Folio 156 recto (1ere colonne) au folio 156
+                        verso (1ere colonne) </locus>
+                     <author>
+                        <forename>Christine</forename>
+                        <surname>de Pizan</surname>
+                     </author>
+                     <title>Les quinze joies de Notre Dame</title>
+                     <incipit>Glorieuse dame Je te salue</incipit>
+                     <explicit>Ostes de moy et met devocion. Amen. Explicit le livre de christine.
+                        Deo gracias</explicit>
+                  </msItemStruct>
+                  <msItemStruct>
+                     <locus from="f157r" to="f174v"> Folio 157 recto (1ere colonne) au folio 174
+                        verso (2e colonne) </locus>
+                     <author>
+                        <forename>Christine</forename>
+                        <surname>de Pizan</surname>
+                     </author>
+                     <title>Dit de la Pastoure</title>
+                     <incipit>Moy de sagece pou duite</incipit>
+                     <explicit>c'est pasture/ Sans qui de vivre n'ai cure</explicit>
+                  </msItemStruct>
+               </msContents>
+               <!-- Description matérielle du manuscrit -->
+               <physDesc>
+                  <objectDesc>
+                     <supportDesc>
+                        <support>Parchemin</support>
+                        <extent>
+                           <width unit="mm">260</width>
+                           <height unit="mm">325</height>
+                        </extent>
+                        <foliation>Deux foliotations (ancienne et moderne) en chiffres
+                           romains.</foliation>
+                     </supportDesc>
+                     <layoutDesc>
+                        <!-- disposition du texte sur le folio -->
+                        <layout columns="2" writtenLines="32"/>
+                     </layoutDesc>
+                  </objectDesc>
+                  <handDesc hands="1">
+                     <!-- @hands = nombre de mains -->
+                     <!-- Déclaration des mains -->
+                     <handNote xml:id="seuleMain">
+                        <p><locus from="f1" to="f174"/>Écriture cursive livresque assez rapide,
+                           encre brune.</p>
+                     </handNote>
+                  </handDesc>
+                  <decoDesc facs="#laVierge">
+                     <p>L'Oraison Notre Dame est illustrée d'une enluminure représentant la Vierge
+                        assise tenant le Christ enfant sur ses genoux. Tous deux sont nimbés d'une
+                        auréole dorée. À leur droite, une femme habillée de blanc se tient debout et
+                        tend un livre à l'enfant.</p>
+                  </decoDesc>
+                  <bindingDesc>
+                     <p>Reliure veau marbré au chiffre de Louis-Philippe. Deux pièces de titre au
+                        dos de peau noire au dos : «Collection Mouchet » et « Poésies de Christine
+                        de Pisan». La reliure a été restaurée, le dos du XIXe siècle est conservé
+                        dans la boîte.</p>
+                  </bindingDesc>
+                  <sealDesc>
+                     <p><locus from="f1r" to="f1r"/>Estampille correspondant au n° 21 bis de
+                        Josserand-Bruno.</p>
+                  </sealDesc>
+               </physDesc>
+               <!-- Histoire et transmission du manuscrit -->
+               <history>
+                  <origin notBefore="1402" notAfter="1405" evidence="internal">Copié à Paris au
+                     début du XVe siècle.</origin>
+                  <provenance>
+                     <p>Provient de la bibliothèque de <ref target="#JBCStP">Jean-Baptiste La Curne
+                           de Sainte-Palaye</ref> lequel en fait une copie (Bibliothèque de l’
+                        Arsenal, ms. 3295). En 1763, <ref target="#JBCStP">La Curne de
+                           Sainte-Palaye</ref> vendit sa bibliothèque au Cabinet des Chartes qui fut
+                        ensuite rattaché à la <ref target="#chR">Bibliothèque de la
+                           Chancellerie</ref>. Une partie de sa collection fit cependant l'objet
+                        d'un échange avec le <ref target="#marquisPaulmy">marquis de Paulmy</ref>
+                        (voir <ref target="#Delisle1868">Delisle</ref>). Ce recueil entra ensuite
+                        dans la bibliothèque de <ref target="#Mouchet">G.J. Mouchet</ref> qui avait
+                        collaboré avec <ref target="#JBCStP">La Curne de Sainte-Palaye</ref> au
+                        Glossaire de l'ancien langage françois. Le manuscrit fut acquis par la <ref
+                           target="#BnF">Bibliothèque Royale ou Impériale</ref> après la mort de
+                           <ref target="#Mouchet">G.J. Mouchet</ref>, survenue en 1807. Extrait de
+                        la collection Mouchet, le volume intégra le Supplément français. </p>
+                     <!-- indications bibliographiques -->
+                     <listBibl>
+                        <bibl xml:id="Connolly.Plumley2006">
+                           <author><forename>Margaret</forename><surname>Connolly</surname></author>
+                           <author><forename>Yolanda</forename><surname>Plumley</surname></author>
+                           <title level="m">Patrons, authors and workshops. Books and book
+                              production in Paris around 1400</title>
+                           <pubPlace>Louvain</pubPlace>
+                           <publisher>Peeters</publisher>
+                           <biblScope unit="page">311-331</biblScope>
+                           <biblScope unit="chapter">Crossing the channel : John Shirley and the
+                              circulation of french lyric poetry in England in the early fifteenth
+                              century</biblScope>
+                           <date>2006</date>
+                        </bibl>
+                        <bibl xml:id="Ouy.etal2012">
+                           <editor><forename>Gilbert</forename><surname>Ouy</surname></editor>
+                           <editor><forename>Christine</forename><surname>Reno</surname></editor>
+                           <editor><forename>Inès</forename><surname>Villela-Petit</surname></editor>
+                           <title level="m">Album Christine de Pizan</title>
+                           <pubPlace>Turnhout</pubPlace>
+                           <publisher>Brepols</publisher>
+                           <date>2012</date>
+                        </bibl>
+                        <bibl xml:id="Delisle1868">
+                           <author>
+                              <forename>Léopold</forename><surname>Delisle</surname>
+                           </author>
+                           <title level="m">Le cabinet des manuscrits de la Bibliothèque impériale;
+                              étude sur la formation de ce dépôt comprenant les éléments d'une
+                              histoire de la calligraphie de la miniature, de la reliure, et du
+                              commerce des livres à Paris avant l'invention de l'imprimerie</title>
+                           <pubPlace>Paris</pubPlace>
+                           <publisher>Imprimerie impériale</publisher>
+                           <date>1868-1881</date>
+                           <biblScope unit="volume">1</biblScope>
+                           <biblScope unit="page">557-575</biblScope>
+                        </bibl>
+                     </listBibl>
+                  </provenance>
+                  <acquisition>
+                     <!-- Marque de possession -->
+                     <stamp>
+                        <location from-custom="f1rl4" to-custom="f1rl6"/>
+                        <mentioned>Bibliothèque Royale</mentioned>
+                     </stamp>
+                     <!-- Lister les pocesseurs connus (et/ou) -->
+                     <listPerson type="owner">
+                        <person xml:id="JBCStP">
+                           <persName><forename>Jean-Baptiste</forename>
+                              <surname>La Curne</surname>
+                              <surname>de Sainte-Palaye</surname></persName>
+                        </person>
+                        <org xml:id="chR">
+                           <orgName>Chancellerie royale de France</orgName>
+                        </org>
+                        <person xml:id="marquisPaulmy">
+                           <persName><forename>Antoine-René</forename>
+                              <surname>de Voyer</surname>
+                              <surname>de Paulmy</surname>
+                              <surname>d'Argenson</surname></persName>
+                        </person>
+                        <org xml:id="BnF">
+                           <orgName>Bibliothèque nationale de France</orgName>
+                        </org>
+                        <person xml:id="Mouchet">
+                           <persName><forename>Georges-Jean</forename>
+                              <surname>Mouchet</surname></persName>
+                        </person>
+                     </listPerson>
+                  </acquisition>
+               </history>
+            </msDesc>
+         </sourceDesc>
+      </fileDesc>
+   </teiHeader>
+   <facsimile>
+      <surface xml:id="f154r">
+         <graphic url="./f154r.JPEG"/>
+         <zone xml:id="rubrique" lry="516" lrx="429" uly="486" ulx="126"/>
+         <zone xml:id="f154a01"
+            points="98,521 86,826 130,828 127,635 235,637 235,562 424,560 422,538 229,536 230,521"/>
+         <zone xml:id="f154a02" points="247,580 441,579 440,554 246,556"/>
+         <zone xml:id="f154a03" points="235,602 234,583 429,582 431,612"/>
+         <zone xml:id="f154a04" points="233,628 441,630 440,606 232,606"/>
+         <zone xml:id="f154a05" points="126,650 331,650 329,624 128,626"/>
+         <zone xml:id="f154a06" points="127,670 348,673 349,646 130,645"/>
+         <zone xml:id="f154a07"
+            points="125,689 234,695 231,711 256,711 256,694 342,694 340,675 124,670"/>
+         <zone xml:id="f154a08"
+            points="127,713 262,718 262,727 285,727 285,716 287,716 286,725 304,727 303,716 308,717 308,726 315,726 316,717 349,718 350,696 307,698 306,691 278,691 280,697 170,696 127,689"/>
+         <zone xml:id="f154a09"
+            points="126,732 160,735 158,746 172,746 173,736 178,737 177,748 193,748 193,738 254,738 254,746 281,746 282,740 324,740 324,722 128,714"/>
+         <zone xml:id="f154a10" points="126,761 376,765 375,739 154,738 154,731 133,731"/>
+         <zone xml:id="f154a11" points="128,781 375,786 376,763 132,757"/>
+         <zone xml:id="f154a12" points="132,805 382,810 382,785 131,781"/>
+         <zone xml:id="f154a13-ave" lry="832" lrx="317" uly="808" ulx="221"/>
+         <zone xml:id="f154a14" points="128,826 130,850 411,854 409,830 127,823"/>
+         <zone xml:id="f154a15" points="126,873 403,875 402,854 124,850"/>
+         <zone xml:id="f154a16" points="123,891 378,897 377,874 122,872"/>
+         <zone xml:id="f154a17" points="126,921 356,923 355,893 127,891"/>
+         <zone xml:id="f154b01" lry="242" lrx="780" uly="212" ulx="477"/>
+         <zone xml:id="f154b02" lry="264" lrx="734" uly="234" ulx="480"/>
+         <zone xml:id="f154b03" points="481,285 720,286 718,258 483,259"/>
+         <zone xml:id="f154b04" lry="306" lrx="735" uly="283" ulx="485"/>
+         <zone xml:id="f154b05" lry="331" lrx="705" uly="305" ulx="476"/>
+         <zone xml:id="f154b06" lry="353" lrx="723" uly="330" ulx="479"/>
+         <zone xml:id="f154b07" lry="377" lrx="752" uly="349" ulx="478"/>
+         <zone xml:id="f154b08" lry="399" lrx="667" uly="371" ulx="478"/>
+         <zone xml:id="f154b09-ave" lry="421" lrx="679" uly="395" ulx="574"/>
+         <zone xml:id="f154b10" lry="448" lrx="713" uly="418" ulx="484"/>
+         <zone xml:id="f154b11" lry="468" lrx="759" uly="440" ulx="484"/>
+         <zone xml:id="f154b12" lry="491" lrx="736" uly="465" ulx="481"/>
+         <zone xml:id="f154b13" lry="514" lrx="728" uly="488" ulx="483"/>
+         <zone xml:id="f154b14" lry="537" lrx="715" uly="511" ulx="480"/>
+         <zone xml:id="f154b15" lry="558" lrx="719" uly="531" ulx="488"/>
+         <zone xml:id="f154b16" lry="580" lrx="733" uly="552" ulx="483"/>
+         <zone xml:id="f154b17" lry="602" lrx="708" uly="578" ulx="480"/>
+         <zone xml:id="f154b18" lry="628" lrx="716" uly="602" ulx="482"/>
+         <zone xml:id="f154b19" lry="649" lrx="707" uly="627" ulx="485"/>
+         <zone xml:id="f154b20" lry="672" lrx="739" uly="646" ulx="483"/>
+         <zone xml:id="f154b21" lry="695" lrx="740" uly="671" ulx="473"/>
+         <zone xml:id="f154b22-ave" lry="716" lrx="679" uly="694" ulx="582"/>
+         <zone xml:id="f154b23" lry="741" lrx="696" uly="718" ulx="485"/>
+         <zone xml:id="f154b24" lry="764" lrx="682" uly="739" ulx="483"/>
+         <zone xml:id="f154b25" lry="789" lrx="739" uly="760" ulx="483"/>
+         <zone xml:id="f154b26" lry="813" lrx="721" uly="783" ulx="482"/>
+         <zone xml:id="f154b27" lry="831" lrx="719" uly="808" ulx="485"/>
+         <zone xml:id="f154b28" lry="856" lrx="728" uly="825" ulx="484"/>
+         <zone xml:id="f154b29" lry="879" lrx="713" uly="852" ulx="480"/>
+         <zone xml:id="f154b30" lry="901" lrx="696" uly="874" ulx="486"/>
+         <zone xml:id="f154b31" lry="925" lrx="703" uly="897" ulx="484"/>
+         <zone xml:id="laVierge" lry="487" lrx="411" uly="207" ulx="134"/>
+      </surface>
+      <surface xml:id="f154v">
+         <graphic url="./f154v.JPEG"/>
+         <zone xml:id="reclame"
+            points="811,1074 817,1117 937,1097 934,1078 916,1075 897,1078 874,1083 857,1083 856,1068"/>
+         <zone xml:id="f154c01"
+            points="229,223 229,241 260,239 258,245 449,244 449,224 345,225 342,211 355,211 364,219 376,221 372,209 361,199 348,198 324,199 317,207 323,223 291,225 291,216 226,222"/>
+         <zone xml:id="f154c02" lry="271" lrx="422" uly="244" ulx="257"/>
+         <zone xml:id="f154c03" lry="298" lrx="469" uly="268" ulx="262"/>
+         <zone xml:id="f154c04-ave" lry="313" lrx="430" uly="293" ulx="333"/>
+         <zone xml:id="f154c05"
+            points="257,341 419,339 418,319 371,318 371,311 359,311 359,321 347,321 348,310 338,307 320,307 310,311 308,316 309,323 289,322 289,311 261,312"/>
+         <zone xml:id="f154c06" lry="363" lrx="472" uly="341" ulx="255"/>
+         <zone xml:id="f154c07" lry="392" lrx="470" uly="361" ulx="260"/>
+         <zone xml:id="f154c08" lry="411" lrx="429" uly="387" ulx="261"/>
+         <zone xml:id="f154c09" lry="438" lrx="477" uly="410" ulx="254"/>
+         <zone xml:id="f154c10" lry="462" lrx="475" uly="435" ulx="253"/>
+         <zone xml:id="f154c11" lry="485" lrx="455" uly="461" ulx="253"/>
+         <zone xml:id="f154c12" lry="510" lrx="506" uly="481" ulx="257"/>
+         <zone xml:id="f154c13" lry="528" lrx="503" uly="508" ulx="254"/>
+         <zone xml:id="f154c14" lry="554" lrx="528" uly="523" ulx="257"/>
+         <zone xml:id="f154c15" lry="576" lrx="550" uly="550" ulx="257"/>
+         <zone xml:id="f154c16" lry="600" lrx="502" uly="568" ulx="262"/>
+         <zone xml:id="f154c17-ave" lry="623" lrx="453" uly="599" ulx="363"/>
+         <zone xml:id="f154c18" lry="649" lrx="487" uly="622" ulx="263"/>
+         <zone xml:id="f154c19" lry="673" lrx="525" uly="651" ulx="265"/>
+         <zone xml:id="f154c20" lry="692" lrx="434" uly="674" ulx="265"/>
+         <zone xml:id="f154c21" lry="717" lrx="482" uly="690" ulx="263"/>
+         <zone xml:id="f154c22" lry="743" lrx="499" uly="718" ulx="263"/>
+         <zone xml:id="f154c23" lry="767" lrx="440" uly="743" ulx="265"/>
+         <zone xml:id="f154c24" lry="791" lrx="470" uly="764" ulx="259"/>
+         <zone xml:id="f154c25" lry="813" lrx="478" uly="785" ulx="263"/>
+         <zone xml:id="f154c26" lry="838" lrx="456" uly="809" ulx="266"/>
+         <zone xml:id="f154c27" lry="858" lrx="488" uly="829" ulx="265"/>
+         <zone xml:id="f154c28" lry="884" lrx="492" uly="856" ulx="266"/>
+         <zone xml:id="f154c29" lry="909" lrx="488" uly="880" ulx="265"/>
+         <zone xml:id="f154c30-ave" lry="925" lrx="466" uly="902" ulx="368"/>
+         <zone xml:id="f154c31" lry="950" lrx="514" uly="924" ulx="266"/>
+         <zone xml:id="f154c32" lry="977" lrx="527" uly="948" ulx="268"/>
+         <zone xml:id="f154d01" lry="249" lrx="870" uly="220" ulx="627"/>
+         <zone xml:id="f154d02" lry="267" lrx="844" uly="243" ulx="627"/>
+         <zone xml:id="f154d03" lry="291" lrx="833" uly="267" ulx="633"/>
+         <zone xml:id="f154d04" lry="319" lrx="881" uly="290" ulx="635"/>
+         <zone xml:id="f154d05" lry="342" lrx="877" uly="316" ulx="625"/>
+         <zone xml:id="f154d06" lry="363" lrx="855" uly="339" ulx="627"/>
+         <zone xml:id="f154d07" lry="386" lrx="857" uly="360" ulx="631"/>
+         <zone xml:id="f154d08" lry="412" lrx="816" uly="383" ulx="632"/>
+         <zone xml:id="f154d09" lry="433" lrx="831" uly="409" ulx="635"/>
+         <zone xml:id="f154d10" lry="459" lrx="852" uly="427" ulx="635"/>
+         <zone xml:id="f154d11-ave" lry="483" lrx="814" uly="454" ulx="721"/>
+         <zone xml:id="f154d12" lry="508" lrx="859" uly="472" ulx="613"/>
+         <zone xml:id="f154d13" lry="530" lrx="863" uly="502" ulx="631"/>
+         <zone xml:id="f154d14" lry="554" lrx="881" uly="525" ulx="631"/>
+         <zone xml:id="f154d15" lry="576" lrx="803" uly="549" ulx="632"/>
+         <zone xml:id="f154d16" lry="598" lrx="816" uly="572" ulx="633"/>
+         <zone xml:id="f154d17" lry="623" lrx="837" uly="591" ulx="635"/>
+         <zone xml:id="f154d18" lry="646" lrx="829" uly="620" ulx="628"/>
+         <zone xml:id="f154d19" lry="666" lrx="841" uly="643" ulx="625"/>
+         <zone xml:id="f154d20" lry="690" lrx="874" uly="666" ulx="632"/>
+         <zone xml:id="f154d21" lry="713" lrx="854" uly="691" ulx="629"/>
+         <zone xml:id="f154d22" lry="736" lrx="842" uly="711" ulx="627"/>
+         <zone xml:id="f154d23" lry="757" lrx="863" uly="736" ulx="630"/>
+         <zone xml:id="f154d24-ave" lry="783" lrx="814" uly="754" ulx="724"/>
+         <zone xml:id="f154d25" lry="807" lrx="911" uly="782" ulx="633"/>
+         <zone xml:id="f154d26" lry="826" lrx="893" uly="804" ulx="633"/>
+         <zone xml:id="f154d27" lry="851" lrx="863" uly="828" ulx="632"/>
+         <zone xml:id="f154d28" lry="878" lrx="864" uly="852" ulx="631"/>
+         <zone xml:id="f154d29" lry="902" lrx="886" uly="876" ulx="622"/>
+         <zone xml:id="f154d30" lry="921" lrx="886" uly="897" ulx="629"/>
+         <zone xml:id="f154d31" lry="943" lrx="870" uly="923" ulx="628"/>
+         <zone xml:id="f154d32" lry="973" lrx="834" uly="942" ulx="622"/>
+      </surface>
+   </facsimile>
+   <text>
+      <body>
+         <pb facs="#f154r"/>
+         <head type="rubrique" facs="#rubrique">Cy commence une oroi&sl;on de <choice>
+               <abbr>nrt</abbr>
+               <expan>nostre</expan>
+            </choice> dame</head>
+         <lg type="colonne">
+            <l facs="#f154a01">O vierge pure incomparable</l>
+            <l facs="#f154a02">Plaine de grace inestimable,</l>
+            <l facs="#f154a03">De dieu mere tre&sl;glorieu&sl;e</l>
+            <l facs="#f154a04">A qui te requiert &sl;ecourable</l>
+            <l facs="#f154a05">Ma priere &sl;oit acceptable</l>
+            <l facs="#f154a06">Devant toy vierge precieu&sl;e</l>
+            <l facs="#f154a07">Doulce dame &sl;i te requier</l>
+            <l facs="#f154a08">Que moctroies ce que je quier</l>
+            <l facs="#f154a09">Cest pour toute &Christ;ienté</l>
+            <l facs="#f154a10">A qui paix et grantjoye acquier</l>
+            <l facs="#f154a11">Devant ton filz et tant enquier</l>
+            <l facs="#f154a12">Que tout bien &sl;oit en nous ente</l>
+            <lg type="aveMaria">
+               <l facs="#f154a13-ave">Ave maria</l>
+            </lg>
+            <l facs="#f154a14">Et &sl;i com &sl;aint bernard te&sl;mongne</l>
+            <l facs="#f154a15">Celle es par qui nous prolongne</l>
+            <l facs="#f154a16">Tout mal et qui ades ne fine</l>
+            <l facs="#f154a17">De procurer <choice>
+                  <abbr>nrt</abbr>
+                  <expan>nostre</expan>
+               </choice> be&sl;ogne</l>
+         </lg>
+         <lg type="colonne">
+            <l facs="#f154b01">Devers dieu priant quil ne&sl;loingne</l>
+            <l facs="#f154b02">De nous &sl;a grace pure et fine</l>
+            <l facs="#f154b03">Pour &sl;aincte egli&sl;e requerir</l>
+            <l facs="#f154b04">Ce veuil quil te plai&sl;e acquerir</l>
+            <l facs="#f154b05">Paix et vraye tran&sl;quillite</l>
+            <l facs="#f154b06">Et &sl;i bon pa&sl;tour nous querir</l>
+            <l facs="#f154b07">Qui tous nous &sl;ait a dieu courir</l>
+            <l facs="#f154b08">En foy et en humilite</l>
+            <lg type="aveMaria">
+               <l facs="#f154b09-ave">Ave maria</l>
+            </lg>
+            <l facs="#f154b10">Vierge &sl;acree pure et ferme</l>
+            <l facs="#f154b11">Si com &sl;aint bernart nous afferme</l>
+            <l facs="#f154b12">En &sl;on &sl;aint &sl;ermon de ladvent</l>
+            <l facs="#f154b13">Celle qui en foy nous conferme</l>
+            <l facs="#f154b14">Et en purte &et-tironien; nous defferme</l>
+            <l facs="#f154b15">Le ciel &sl;i come il fu convent</l>
+            <l facs="#f154b16">Je te pry pour tous les prelas</l>
+            <l facs="#f154b17">De &sl;aincte egli&sl;e que des las</l>
+            <l facs="#f154b18">De lennemy tu les deffendes</l>
+            <l facs="#f154b19">Cures et pre&sl;tres leur &sl;oulas</l>
+            <l facs="#f154b20">Soit en bien faire et jamais las</l>
+            <l facs="#f154b21">Ne &sl;oient et quau ciel les rendes</l>
+            <lg type="aveMaria">
+               <l facs="#f154b22-ave">Ave maria</l>
+            </lg>
+            <l facs="#f154b23">O nette pure et enterine</l>
+            <l facs="#f154b24">De toute bonte la racine</l>
+            <l facs="#f154b25">Si com &sl;aint Jerome nous dit</l>
+            <l facs="#f154b26">A&sl;&sl;i&sl;e au plus hau&sl;t <choice>
+                  <abbr>t&apos;</abbr>
+                  <expan>ter</expan>
+               </choice>mine</l>
+            <l facs="#f154b27">Du ciel par la grace divine</l>
+            <l facs="#f154b28">Apres ton filz com fut predit</l>
+            <l facs="#f154b29">Pour le roy de france te pry</l>
+            <l facs="#f154b30">Quen pitié tu oyes le cry</l>
+            <l facs="#f154b31">De &sl;es bons &et-tironien; loyaux amis</l>
+         </lg>
+         <pb facs="#f154v"/>
+         <lg type="colonne">
+            <l facs="#f154c01">Paix et vraye &sl;antr de&sl;cri</l>
+            <l facs="#f154c02">A lui et au livre le&sl;cry</l>
+            <l facs="#f154c03">Ou dieu a tous &sl;es e&sl;leuz mis</l>
+            <lg type="aveMaria">
+               <l facs="#f154c04-ave">Ave maria</l>
+            </lg>
+            <l facs="#f154c05">O tu Vierge <choice>
+                  <abbr>p&apos;</abbr>
+                  <expan>pré</expan>
+               </choice>de&sl;tinee</l>
+            <l facs="#f154c06">Tre&sl;avant que tu fu&sl;&sl;es nee</l>
+            <l facs="#f154c07">Ain&sl;i le di&sl;t &sl;aint augu&sl;tin</l>
+            <l facs="#f154c08">De la trinite ordonnee</l>
+            <l facs="#f154a09">Pour <choice>
+                  <abbr>nrt</abbr>
+                  <expan>nostre</expan>
+               </choice> &sl;auvement donnee</l>
+            <l facs="#f154c10">Pure et parfaitte par de&sl;tin</l>
+            <l facs="#f154c11">Pour <choice>
+                  <abbr>nrt</abbr>
+                  <expan>nostre</expan>
+               </choice> royne de France</l>
+            <l facs="#f154c12">Te pry quelle nait ja &sl;ouffrance</l>
+            <l facs="#f154c13">De peine infernal et lui donnes</l>
+            <l facs="#f154c14">Joye et paix et tiens en &sl;ouffrance</l>
+            <l facs="#f154c15">Long temps au monde apres loutrance</l>
+            <l facs="#f154c16">De la mort de &sl;on ame ordonnes</l>
+            <lg type="aveMaria">
+               <l facs="#f154c17-ave">Ave maria</l>
+            </lg>
+            <l facs="#f154c18">Dame des angels tre&sl;courtoi&sl;e</l>
+            <l facs="#f154c19">Si com te&sl;moigne &sl;aint ambroi&sl;e</l>
+            <l facs="#f154c20">Mirouer de toute vertu</l>
+            <l facs="#f154c21">Vraye humilité qui la noi&sl;e</l>
+            <l facs="#f154c22">D orgueil rabat et qui raquoi&sl;e</l>
+            <l facs="#f154c23">D ire la force et la vertu</l>
+            <l facs="#f154c24">Paix bonne vie &et-tironien; bonne fin</l>
+            <l facs="#f154c25">Donne à mon <choice>
+                  <abbr>&sl;g</abbr>
+                  <expan>seigneur</expan>
+               </choice> le daulphin</l>
+            <l facs="#f154c26">Et &sl;cience pour gouv<choice>
+                  <abbr>&apos;</abbr>
+                  <expan>er</expan>
+               </choice>ner</l>
+            <l facs="#f154c27">Le peuple qui de bon cuer fin</l>
+            <l facs="#f154c28">L aime et veulles qua celle fin</l>
+            <l facs="#f154c29">Apres le pere il pui&sl;t regner</l>
+            <lg type="aveMaria">
+               <l facs="#f154c30-ave">Ave maria</l>
+            </lg>
+            <l facs="#f154c31">Royne qui des maulx nous leve</l>
+            <l facs="#f154c32">Le&sl;quels nous empetra dame eve</l>
+         </lg>
+         <lg type="colonne">
+            <l facs="#f154d01">Si com &sl;aint augu&sl;tin raconte</l>
+            <l facs="#f154d02">Tu es celle qui nes pas teve</l>
+            <l facs="#f154d03">A nous expurger de la teve</l>
+            <l facs="#f154d04">Du pechie qui trop nous &sl;urmonte</l>
+            <l facs="#f154d05">Pour les enfans du roy priere</l>
+            <l facs="#f154d06">Te fais Vierge tre&sl; &sl;inguliere</l>
+            <l facs="#f154d07">Que tu leur donnes bonne vie</l>
+            <l facs="#f154b08">De vraye &sl;cience lumiere</l>
+            <l facs="#f154d09">Et paradis apres la biere</l>
+            <l facs="#f154d10">En eulx &sl;oit ta grace a&sl;&sl;ouvie</l>
+            <lg type="aveMaria">
+               <l facs="#f154d11-ave">Ave maria</l>
+            </lg>
+            <l facs="#f154d12">Tre&sl;pure quon ne puet louer</l>
+            <l facs="#f154d13">Souffi&sl;amment tant alouer</l>
+            <l facs="#f154d14">Si &sl;aiche nuilz di&sl;t &sl;aint Jerome</l>
+            <l facs="#f154d15">De doctrine le parlouer</l>
+            <l facs="#f154d16">Et donne&sl;te le mirouer</l>
+            <l facs="#f154d17">Le pilier de foy et la co&sl;me</l>
+            <l facs="#f154d18">Pour le noble duc dorliens</l>
+            <l facs="#f154d19">Te pry que gardes des liens</l>
+            <l facs="#f154d20">De lennemy qui tou&sl;jours veille</l>
+            <l facs="#f154d21">Prie ton filz que de tous biens</l>
+            <l facs="#f154d22">Il rempli&sl;&sl;e lui &et-tironien; les &sl;iens</l>
+            <l facs="#f154d23">Et lame en paradis requeulle</l>
+            <lg type="aveMaria">
+               <l facs="#f154d24-ave">Ave maria</l>
+            </lg>
+            <l facs="#f154d25">Vierge qui tous les pechiez dompte</l>
+            <l facs="#f154d26">Dont en &sl;on &sl;ermon nous raconte</l>
+            <l facs="#f154d27">Saint bernard qui dit &et-tironien; raccorde</l>
+            <l facs="#f154d28">Que de toy louer adroit compte</l>
+            <l facs="#f154d29">Nul ne&sl;t &sl;ouffi&sl;ant &et-tironien; peu monte</l>
+            <l facs="#f154d30">Vers ta bonté quant quon recorde</l>
+            <l facs="#f154d31">Pour les oncles du roy prier</l>
+            <l facs="#f154d32">Je te vueil &et-tironien; mercy crier</l>
+         </lg>
+         <lg type="reclame">
+            <l facs="#reclame">Que tu leur</l>
+         </lg>
+      </body>
+   </text>
+</TEI>
